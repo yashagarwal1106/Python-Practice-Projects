@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+venv/
+**/states_to_learn
+**/words_to_learn.csv
+**/password-manager/data.json
