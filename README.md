@@ -58,7 +58,3 @@ For the email exercises, set `PYTHON_PRACTICE_EMAIL` and `PYTHON_PRACTICE_EMAIL_
 - [turtle Etch](turtle/turtle_Etch/)
 - [turtle race](turtle/turtle_race/)
 - [turtle shape](turtle/turtle_shape/)
-
-## About this collection
-
-This is a snapshot of the original default-branch files, not a migration of Git history, issues or other branches. Generated caches and prior personal data are not included. RecoverAI is a separate project.
